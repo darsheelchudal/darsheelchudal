@@ -5,17 +5,17 @@
 <img src="https://user-images.githubusercontent.com/74038190/219923823-bf1ce878-c6b8-4faa-be07-93e6b1006521.gif" width="500"/>
 
   
-- 🔭 I’m currently working on **my own**
+- 🔭 I’m currently working on **Data Engineering Projects**
 
-- 🌱 I’m currently learning **Javascript and it's Utilities**
+- 🌱 I’m currently learning **DataBricks**
 
-- 👯 I’m looking to collaborate on **Innovative projects**
+- 👯 I’m looking to collaborate on **Data Intensive Projects**
 
-- 💬 Ask me about **React.js, Next.js, Node/Express.js**
+- 💬 Ask me about **Apache Spark, Apache Hadoop, PySpark, Amazon Redshift, Panda, Snowflake**
 
-- 📫 How to reach me **darsheelchudal11@gmail.com**
+- 📫 How to reach me: **darsheelchudal11@gmail.com**
 
-- ⚡ Fun fact **I love writing code in javascrpt with a sip of tea.**
+- ⚡ Fun fact **I love building Data Pipelines which are reliable, consistent and satisfy the organizational needs. **
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
